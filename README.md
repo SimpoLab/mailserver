@@ -1,4 +1,7 @@
 # Mailserver
+> [!WARNING]
+> **Unmaintained.** This guide was written in 2021–2023 and is no longer maintained; the repository is archived. Software versions, defaults and best practices may have changed since, so double-check against current documentation.
+
 Setting up a proper mailserver is anything but simple, especially if you want to be considered reputable by other servers. In this guide I explain what I did for setting up and configuring my mailserver with Postfix and Dovecot. I'll assume you want to run everything on the same machine and you already own a domain.
 
 
